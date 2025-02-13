@@ -1,1 +1,1 @@
-<p align="center">All related assets are copyright<br/>&copy; Easter Company, all rights reserved.</p>
+<p align="center">All related assets are copyright &copy; Easter Company.</p>
