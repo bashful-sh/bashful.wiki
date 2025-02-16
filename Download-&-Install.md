@@ -1,6 +1,10 @@
-## Download & Install
+## Automatic Installation
 
 To begin using bashful, download and install it using our automatic script at [bashful-sh.github.io](https://bashful-sh.github.io).
+
+```sh
+curl -fsSL https://bashful-sh.github.io/install.sh | bash
+```
 
 ## Manual Installation
 
