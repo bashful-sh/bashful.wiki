@@ -1,5 +1,3 @@
-# Bashful Python
-
 Bashful comes with a Python virtual environment
 which it uses to help extend bash functionality.
 

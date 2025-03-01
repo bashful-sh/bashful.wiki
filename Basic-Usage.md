@@ -1,5 +1,3 @@
-# Basic Usage
-
 Bashful has a core set of commands that will
 make your daily developer experience a whole
 10X better.

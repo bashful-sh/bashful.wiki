@@ -1,5 +1,3 @@
-# Download & Install
-
 Using the automatic installation script will overwrite any
 existing customisations you've made to your `.bashrc` script.
 If you would like to maintain your current bash profile,

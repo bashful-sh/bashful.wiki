@@ -1,4 +1,4 @@
-# Bashful
+# Index
 
 * [Home][home]
 * [Download & Install][install]
