@@ -2,6 +2,10 @@ Bashful has a core set of commands that will
 make your daily developer experience a whole
 10X better.
 
+But, first we need to know a few basic commands
+just to make sure our bashful environment stays
+healthy.
+
 ## Bashful
 
 The core bashful interface command.
