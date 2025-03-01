@@ -1,4 +1,4 @@
-<img align="center" src="https://bashful-sh.github.io/static/meta/preview-banner-transparent.png" width="100%" height="auto"/>
+<img align="center" src="https://bashful-sh.github.io/static/meta/preview-banner-transparent.png" width="100%" height="auto" alt="bashful banner"/>
 
 ## Introduction
 
