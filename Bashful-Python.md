@@ -79,5 +79,5 @@ bpy.llm
 ```
 
 ```bash
-  --chat (-c) [optional arugment to perform inference on the model directly]
+  --chat (-c) [optional arugment for directly inferencing the model]
 ```
